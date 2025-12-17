@@ -1,0 +1,10 @@
+name: macOS-Terminal-Access
+on: workflow_dispatch  # Позволява ръчно стартиране
+
+jobs:
+  macos-access:
+    runs-on: macos-15  # Използва най-новия macOS Sequoia (актуален за края на 2025)
+    steps:
+      - name: Setup Tmate Session
+        uses: mxschmitt/action-tmate@v3
+        timeout-minutes: 360 # Машината ще работи до 6 часа
